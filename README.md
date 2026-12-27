@@ -21,6 +21,14 @@ CareerPilot is an AI-powered web application that helps students and early-caree
 - Vite
 - Browser Local Storage
 
+# CareerPilot 🚀
+
+**AI-powered Career & Internship Assistant**
+
+[Live Demo](https://careerpilot-6468.ai.studio/)
+
+CareerPilot is an AI-powered web application that helps students and early-career professionals prepare for internships and job opportunities using Google's Gemini API.
+
 ## Developer
 
 **Zeynep Ezgi Yakışan**
